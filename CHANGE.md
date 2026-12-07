@@ -6,6 +6,7 @@ Changes are grouped by application because the CLI and GUI use independent versi
 
 ### Unreleased
 
+- Update `serde_json` dependency to 1.0.157 to address security advisories RUSTSEC-2026-0649 and RUSTSEC-2026-0650, and update yanked `pin-project-lite` to 0.2.19.
 - Update `cookie` dependency to 0.18.3 to address security advisory RUSTSEC-2026-0594.
 
 ### 1.1.1
